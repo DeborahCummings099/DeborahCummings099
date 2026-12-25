@@ -1,16 +1,23 @@
-## Hi there 👋
+# Sup, I'm DeborahCummings099
 
-<!--
-**DeborahCummings099/DeborahCummings099** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Systems programmer · SQL & PostgreSQL
 
-Here are some ideas to get you started:
+I'm a systems programmer. Turning coffee into commits. Writing from Porto Alegre, Brazil.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## A few things about me
+
+- 🌱 Learning Latvian and German
+- 🗣️ Native Greek, conversational German
+- 🔭 Currently building a weekend experiment
+- 📍 Based in Porto Alegre, Brazil
+
+## Daily drivers
+
+- Swift, C++, Rust & Linux, R, Python & pandas, PHP
+
+## Off-screen
+
+- Big on film photography
+- Trying to keep the plants alive
+
+_Happy coding!_
